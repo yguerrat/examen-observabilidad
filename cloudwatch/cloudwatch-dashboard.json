@@ -1,0 +1,50 @@
+{
+    "widgets": [
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": true,
+                "metrics": [
+                    [ "AWS/EC2", "CPUUtilization", "InstanceId", "i-08cf5deadbd923caa" ]
+                ],
+                "region": "us-east-1"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/EC2", "EBSWriteBytes", "InstanceId", "i-08cf5deadbd923caa" ]
+                ],
+                "region": "us-east-1",
+                "setPeriodToTimeRange": true
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 0,
+            "width": 7,
+            "height": 6,
+            "properties": {
+                "sparkline": true,
+                "view": "singleValue",
+                "metrics": [
+                    [ "AWS/EC2", "NetworkOut", "InstanceId", "i-08cf5deadbd923caa" ]
+                ],
+                "region": "us-east-1"
+            }
+        }
+    ]
+}
